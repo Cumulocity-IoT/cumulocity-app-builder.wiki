@@ -13,7 +13,7 @@
 # Release 1.3
 
 ## New Features
-* **Support for the Latest Cumulocity Version:** Based on Cumulocity 1006.7.x (Next Major stable release)
-* **Simulators visibility:** Non-Admin user can have access to view simulators in read-only mode.
+* **Support for the Latest Cumulocity Version:** Based on Cumulocity 1006.7.x (Next major stable release)
+* **Simulators Visibility:** Non-Admin user can have access to view simulators in read-only mode.
 * **Open Source Disclaimer:** Disclaimer for first time application builder user.
 * Various bug fixes
