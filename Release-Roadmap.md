@@ -20,6 +20,7 @@
 * **Open Source Disclaimer:** Disclaimer for first time application builder user.
 * **Simulators Visibility:** Non-Admin user can have access to view simulators in read-only mode.
 * **New Welcome Templates:** Additional Welcome templates will be available for user.
+* **Gainsight Integration:** Integration with Gainsight.
 * Various bug fixes
 
 
