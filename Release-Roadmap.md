@@ -8,6 +8,7 @@
 * **GainSight Integration:** Ability for user to enabled/disabled GainSight for Application Builder.
 * **Dashboard Configuration Updates:** Now user can select device or group instead of manual typing deviceId/groupId.
 * **Welcome Screen Updates:** Welcome screen template updated with Markdown widget for better user experience.
+* **Support for the Latest Cumulocity Version:** Based on Cumulocity 1007.x.x (major stable release).
 * Various bug fixes
 
 ***
