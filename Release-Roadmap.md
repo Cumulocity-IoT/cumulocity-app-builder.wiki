@@ -7,7 +7,7 @@
 * **New Home Page:** New Home Page with quick start videos, help and support information.
 * **GainSight Integration:** Ability for user to enabled/disabled GainSight for Application Builder.
 * **Dashboard Configuration Updates:** Now user can select device or group instead of manual typing deviceId/groupId.
-* **Welcome Screen Updated:** Welcome screen updated with Markdown widget
+* **Welcome Screen Updates:** Welcome screen template updated with Markdown widget for better user experience.
 * Various bug fixes
 
 ***
