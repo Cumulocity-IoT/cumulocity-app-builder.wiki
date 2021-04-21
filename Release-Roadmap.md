@@ -13,7 +13,6 @@
 # Release 1.2.6
 ## New Features
 * **Support for the Latest Cumulocity Version:** Based on Cumulocity 1009.x.x (major stable release).
-* **Simulators Visibility:** Non-Admin user can have access to view simulators in read-only mode.
 * **Dashboard Catalog:** user can select any pre-design template for dashboard and also ability to install dependent widgets.
 * Various bug fixes
 
