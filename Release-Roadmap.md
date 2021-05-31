@@ -19,10 +19,15 @@
 * **Dashboard Catalog:** user can select any pre-design template for dashboard and also ability to install dependent widgets.
 * Various bug fixes
 
+***
+# Release 1.2.7
+## New Features
+* **Support for the Latest Cumulocity Version:** Based on Cumulocity 1010.x.x (major stable release).
+* Various bug fixes
 
 ***
 # Release 1.3
 
 ## New Features
-* **Support for the Latest Cumulocity Version:** Based on Cumulocity 1010.x.x (Update to Angular 11).
+* **Support for the Latest Cumulocity Version:** Based on Cumulocity 1011.x.x (Update to Angular 11).
 * Various bug fixes
