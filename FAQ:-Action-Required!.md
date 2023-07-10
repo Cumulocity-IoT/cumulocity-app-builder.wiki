@@ -27,4 +27,5 @@ If you have an admin role, you will receive an upgrade notification at the botto
 Once you initiate the upgrade, Application Builder will guide you through the necessary steps to complete the process. This may involve confirming your intention to upgrade, Widget compatibility list, What’s new in the release, and following any additional instructions presented during the upgrade procedure.
 
 
-
+## Looking for Support?
+Get your questions answered and stay up to date with the latest news on [Software AG Tech Community](https://tech.forums.softwareag.com/tag/Cumulocity-IoT).
